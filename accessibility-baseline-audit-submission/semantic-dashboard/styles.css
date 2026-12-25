@@ -190,3 +190,19 @@ legend {
   padding: 0 8px;
 }
 
+dialog {
+  width: min(90%, 450px);
+  border: 1px solid #687386;
+  border-radius: 8px;
+  padding: 24px;
+  color: #202938;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+dialog button {
+  margin-top: 12px;
+}
+
