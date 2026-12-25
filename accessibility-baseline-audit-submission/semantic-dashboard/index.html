@@ -9,19 +9,20 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#main-content">
+<a class="skip-link" href="#main-content">
   Skip to main content
 </a>
 
-  <header>
-    <h1>Enterprise Dashboard</h1>
+<header>
+  <h1>Enterprise Dashboard</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Dashboard</a>
+    <a href="reports.html">Reports</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+</header>
 
-    <nav aria-label="Main navigation">
-      <a href="index.html">Dashboard</a>
-      <a href="reports.html">Reports</a>
-      <a href="settings.html">Settings</a>
-    </nav>
-  </header>
+<div class="dashboard-layout">
 
   <aside aria-label="Sidebar">
     <h2>Quick Links</h2>
@@ -38,16 +39,27 @@
     <section aria-labelledby="overview-title">
       <h2 id="overview-title">Dashboard Overview</h2>
 
-      <article>
+      <div class="card">
         <h3>Welcome</h3>
         <p>Welcome to your accessible enterprise dashboard.</p>
-      </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="activity-title">
+      <h2 id="activity-title">Recent Activity</h2>
+
+      <div class="card">
+        <p>Your dashboard is ready for data and reports.</p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Enterprise Dashboard</p>
-  </footer>
+</div>
+
+<footer>
+  <p>&copy; 2026 Enterprise Dashboard</p>
+</footer>
+
 
 </body>
 </html>
