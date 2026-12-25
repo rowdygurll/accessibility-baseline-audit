@@ -157,6 +157,34 @@
   </div>
 </section>
 
+<section aria-labelledby="dialog-section-title">
+  <h2 id="dialog-section-title">Modal Dialog Example</h2>
+
+  <div class="card">
+    <button type="button" id="open-modal">
+      Open Information
+    </button>
+  </div>
+</section>
+
+<dialog
+  id="info-modal"
+  aria-labelledby="modal-title"
+  aria-describedby="modal-description"
+>
+  <h2 id="modal-title">Dashboard Information</h2>
+
+  <p id="modal-description">
+    This is an accessible modal dialog.
+    You can close it using the close button
+    or by pressing the Escape key.
+  </p>
+
+  <button type="button" id="close-modal">
+    Close
+  </button>
+</dialog>
+
   </main>
 
 </div>
