@@ -107,3 +107,38 @@ footer {
     padding: 16px;
   }
 }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding: 12px 0;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  border: 1px solid #d7dce3;
+}
+
+th {
+  background: #e8edf5;
+  color: #172b4d;
+}
+
+tr:focus-within {
+  outline: 2px solid #174ea6;
+}
+
+@media (max-width: 600px) {
+  .card {
+    overflow-x: auto;
+  }
+}
+
