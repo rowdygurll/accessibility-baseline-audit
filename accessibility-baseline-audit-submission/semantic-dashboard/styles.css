@@ -142,3 +142,51 @@ tr:focus-within {
   }
 }
 
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 18px 0;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
+  border: 1px solid #687386;
+  border-radius: 5px;
+  font: inherit;
+}
+
+button {
+  background: #174ea6;
+  color: #ffffff;
+  padding: 12px 20px;
+  border: 2px solid #174ea6;
+  border-radius: 5px;
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover {
+  background: #123b7a;
+}
+
+button:focus-visible {
+  outline: 3px solid #e09b00;
+  outline-offset: 3px;
+}
+
+fieldset {
+  border: 1px solid #aab3c0;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 8px;
+}
+
